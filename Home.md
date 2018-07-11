@@ -1,3 +1,3 @@
 Welcome to the openMEDIADESK wiki!
 
-* [[RoadMap]]
+* Roadmap see https://github.com/openMEDIADESK/openMEDIADESK/releases
